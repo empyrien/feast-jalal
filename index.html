@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Feast of Jalál — Bahá’í Feast Program</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+  :root {
+    --bg: #faf8f5;
+    --text: #2c2420;
+    --text-light: #6b5e54;
+    --accent: #8b6f4e;
+    --accent-light: #d4c4a8;
+    --border: #e8e0d6;
+    --card-bg: #ffffff;
+    --shadow: rgba(139, 111, 78, 0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hero {
+    text-align: center;
+    padding: 3rem 1.5rem 2rem;
+    background: linear-gradient(180deg, #f0ebe4 0%, var(--bg) 100%);
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 3.4rem;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    margin-bottom: 0.35rem;
+  }
+  .subtitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    color: var(--text-light);
+  }
+  .ornament {
+    text-align: center;
+    color: var(--accent-light);
+    font-size: 1.4rem;
+    margin: 1rem 0 0.5rem;
+    letter-spacing: 0.5em;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1.25rem 3rem;
+  }
+  .intro, .section-card, .quote-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 12px var(--shadow);
+    border-radius: 14px;
+    padding: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .intro p { margin-bottom: 0.8rem; }
+  .intro p:last-child { margin-bottom: 0; }
+  h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+  .agenda-item-title {
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 0.35rem;
+  }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 0.4rem; }
+  .quote-card { cursor: pointer; transition: box-shadow 0.2s ease; }
+  .quote-card:hover { box-shadow: 0 4px 20px rgba(139, 111, 78, 0.12); }
+  .quote-header {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
+  .quote-number {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.9rem;
+    color: var(--accent);
+    min-width: 2rem;
+    text-align: center;
+  }
+  .quote-source { flex: 1; color: var(--text-light); font-size: 1.05rem; }
+  .quote-source .author { color: var(--text); font-weight: 600; }
+  .toggle-icon { color: var(--accent-light); font-size: 1.1rem; transition: transform 0.25s ease; }
+  .quote-body { max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.25s ease; }
+  .quote-card.open .quote-body { max-height: 1200px; opacity: 1; margin-top: 1rem; }
+  .quote-card.open .toggle-icon { transform: rotate(180deg); }
+  .quote-text {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.45rem;
+    line-height: 1.8;
+    border-left: 2px solid var(--accent-light);
+    padding-left: 1.15rem;
+  }
+  .quote-link {
+    display: inline-block;
+    margin-top: 0.9rem;
+    color: var(--accent);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .quote-link:hover { text-decoration: underline; }
+  .small-note {
+    text-align: center;
+    color: var(--text-light);
+    font-style: italic;
+    margin-top: 1.5rem;
+  }
+  footer {
+    text-align: center;
+    color: var(--accent-light);
+    padding: 2rem 1rem;
+    font-size: 0.85rem;
+  }
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 2.5rem; }
+    .quote-text { font-size: 1.28rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Feast of Jalál</h1>
+    <p class="subtitle">Bahá’í Nineteen Day Feast Program • Month of Glory</p>
+    <div class="ornament">✦ ✦ ✦</div>
+  </div>
+
+  <div class="container">
+    <div class="intro">
+      <p><strong>Current Bahá’í month:</strong> Jalál, the month of <em>Glory</em>.</p>
+      <p>This Feast page follows the same warm, simple format as the devotional site, but shaped for Feast: devotional, administrative, then social.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>Program Flow</h2>
+      <div class="agenda-item-title">1. Devotional</div>
+      <ul>
+        <li>Open with prayer and passages on glory, unity, and service.</li>
+        <li>Invite 2 to 5 friends to read the selections below.</li>
+      </ul>
+      <div class="agenda-item-title" style="margin-top:0.9rem;">2. Administrative</div>
+      <ul>
+        <li>Share news from the institutions and the wider Bahá’í community.</li>
+        <li>Consult on local needs, upcoming plans, and opportunities for service.</li>
+      </ul>
+      <div class="agenda-item-title" style="margin-top:0.9rem;">3. Social</div>
+      <ul>
+        <li>Close with fellowship, hospitality, and joyful conversation.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>Suggested Devotional Readings</h2>
+      <p style="color: var(--text-light);">Tap any reading to expand or collapse it.</p>
+    </div>
+
+    <div class="quote-card open" onclick="toggleQuote(this)">
+      <div class="quote-header">
+        <div class="quote-number">1</div>
+        <div class="quote-source"><span class="author">Bahá’u’lláh</span> — <em>Gleanings</em>, XI</div>
+        <div class="toggle-icon">▾</div>
+      </div>
+      <div class="quote-body">
+        <div class="quote-text">All glory be to this Day, the Day in which the fragrances of mercy have been wafted over all created things, a Day so blest that past ages and centuries can never hope to rival it.</div>
+        <a class="quote-link" href="https://reference.bahai.org/en/t/b/GWB/gwb-11.html" target="_blank">Read online ↗</a>
+      </div>
+    </div>
+
+    <div class="quote-card" onclick="toggleQuote(this)">
+      <div class="quote-header">
+        <div class="quote-number">2</div>
+        <div class="quote-source"><span class="author">‘Abdu’l-Bahá</span> — <em>Bahá’í Prayers</em>, pp. 234–235</div>
+        <div class="toggle-icon">▾</div>
+      </div>
+      <div class="quote-body">
+        <div class="quote-text">He is the All-Glorious! O God, my God! Lowly and tearful, I raise my suppliant hands to Thee and cover my face in the dust of that Threshold of Thine, exalted above the knowledge of the learned, and the praise of all that glorify Thee... Fulfill his heart’s desire, O Lord! Illumine his heart, gladden his bosom, kindle his light, that he may serve Thy Cause and Thy servants.</div>
+        <a class="quote-link" href="https://reference.bahai.org/en/t/c/BP/bp-177.html" target="_blank">Read online ↗</a>
+      </div>
+    </div>
+
+    <div class="quote-card" onclick="toggleQuote(this)">
+      <div class="quote-header">
+        <div class="quote-number">3</div>
+        <div class="quote-source"><span class="author">Bahá’u’lláh</span> — <em>Proclamation of Bahá’u’lláh</em>, pp. ix–xiv</div>
+        <div class="toggle-icon">▾</div>
+      </div>
+      <div class="quote-body">
+        <div class="quote-text">That all nations should become one in faith and all men as brothers; that the bonds of affection and unity between the sons of men should be strengthened; that diversity of religion should cease, and differences of race be annulled, what harm is there in this?</div>
+        <a class="quote-link" href="https://reference.bahai.org/en/t/b/PB/pb-1.html" target="_blank">Read online ↗</a>
+      </div>
+    </div>
+
+    <div class="quote-card" onclick="toggleQuote(this)">
+      <div class="quote-header">
+        <div class="quote-number">4</div>
+        <div class="quote-source"><span class="author">Bahá’u’lláh</span> — <em>Proclamation of Bahá’u’lláh</em>, pp. ix–xiv</div>
+        <div class="toggle-icon">▾</div>
+      </div>
+      <div class="quote-body">
+        <div class="quote-text">Let not a man glory in this, that he loves his country; let him rather glory in this, that he loves his kind.</div>
+        <a class="quote-link" href="https://reference.bahai.org/en/t/b/PB/pb-1.html" target="_blank">Read online ↗</a>
+      </div>
+    </div>
+
+    <div class="quote-card" onclick="toggleQuote(this)">
+      <div class="quote-header">
+        <div class="quote-number">5</div>
+        <div class="quote-source"><span class="author">‘Abdu’l-Bahá</span> — <em>Bahá’í Prayers</em>, pp. 234–235</div>
+        <div class="toggle-icon">▾</div>
+      </div>
+      <div class="quote-body">
+        <div class="quote-text">O Lord, my God! Give me Thy grace to serve Thy loved ones, strengthen me in my servitude to Thee, illumine my brow with the light of adoration in Thy court of holiness.</div>
+        <a class="quote-link" href="https://reference.bahai.org/en/t/c/BP/bp-177.html" target="_blank">Read online ↗</a>
+      </div>
+    </div>
+
+    <p class="small-note">Month of Jalál means Glory.</p>
+  </div>
+
+  <footer>
+    <div class="ornament" style="margin-bottom:0.75rem;">✦</div>
+    Prepared with love for a Nineteen Day Feast
+  </footer>
+
+<script>
+function toggleQuote(card) {
+  card.classList.toggle('open');
+}
+</script>
+</body>
+</html>
